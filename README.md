@@ -54,6 +54,13 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
+## Cloudflare deployment
+
+The Cloudflare adapter generates Build Output for the Cloudflare CLI. Use
+`npm run deploy` to build and deploy locally. If Cloudflare runs the build
+separately, set its deploy command to `npx cf deploy --prebuilt` instead of
+`npx wrangler deploy`.
+
 ## 👀 Want to learn more?
 
 Check out [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
